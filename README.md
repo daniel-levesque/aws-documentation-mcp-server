@@ -4,6 +4,10 @@ Model Context Protocol (MCP) server for AWS Documentation
 
 This MCP server provides tools to access AWS documentation, search for content, and get recommendations.
 
+<a href="https://glama.ai/mcp/servers/@daniel-levesque/aws-documentation-mcp-server">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@daniel-levesque/aws-documentation-mcp-server/badge" alt="AWS Documentation Server MCP server" />
+</a>
+
 ## Features
 
 - **Read Documentation**: Fetch and convert AWS documentation pages to markdown format
